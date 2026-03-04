@@ -1,0 +1,43 @@
+# Virtual Environment
+
+.venv/
+venv/
+env/
+
+# Python cache files
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+
+.ipynb_checkpoints/
+
+# Environment variables
+
+.env
+
+# IDE settings
+
+.vscode/
+.idea/
+
+# Python packaging
+
+build/
+dist/
+*.egg-info/
+
+# Logs
+
+*.log
+
+# Temporary files
+
+*.tmp
+
+# Matplotlib cache
+
+.matplotlib/
