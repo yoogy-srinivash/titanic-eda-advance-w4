@@ -95,7 +95,7 @@ This project was implemented using the following tools and libraries:
 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/titanic-eda.git
+git clone https://github.com/yoogy-srinivash/titanic-eda-advance-w4.git
 ```
 
 2. Navigate to the project directory
